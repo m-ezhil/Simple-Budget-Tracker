@@ -58,8 +58,8 @@ The app will run on **http://localhost:3000**
 
 ---
 
-## 📸 Screenshots
-(Add screenshots here once available)
+## 📸 Screenshots 
+![](./public/Screenshot1.png)
 
 ---
 
